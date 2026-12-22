@@ -4,6 +4,9 @@
 - Type: Yeseva One + Mulish. Slogan verbatim from the bio.
 - Phone and email are not public: marked [A CONFIRMAR].
 
+## v2 (22 Dec 2026)
+The house is as wide as the screen, with four windows and real shutters that open once on load (signature motion). Weddings use a table in the atelier's own colours; natural and preserved flowers are two halves. Contact placeholder removed: requests go by Instagram message, the only public contact.
+
 ## Contrast (WCAG AA)
 | Pair | Ratio |
 |---|---|
